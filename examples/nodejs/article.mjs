@@ -2,7 +2,7 @@
 // Usage: PILOTERR_API_KEY=your-key node article.mjs
 
 const params = new URLSearchParams({
-  "query": "https://www.marketingdive.com/news/abercrombie-fitch-casts-real-life-off-campus-couple-for-holiday-campaig/876264/",
+  "query": "https://www.marketingdive.com/news/netflix-taps-kieran-culkin-to-redefine-what-counts-as-a-holiday-film/877185/",
 });
 
 const response = await fetch(`https://api.piloterr.com/v2/marketingdive/article?${params}`, {
